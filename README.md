@@ -1,82 +1,233 @@
 # Student Management System
 
-> This is a simple web-based open source software written in PHP and JavaScript. This was specifically written for school or educational organization. You can easily install this system in your own server.
+A web-based Student Management System designed to simplify and organize the daily administrative and academic activities of educational institutions. The application provides a centralized platform to manage student information, admissions, attendance, payments, examinations, results, notices, and institutional reports.
 
-> If you find any bug or added new feature feel free to send a pull request.
+The system includes an interactive dashboard and administrative features to help institutions manage their operations efficiently.
 
-> If you have any suggestions feel free create issues.
+This repository is maintained by **Anuradha Pradhan**.
 
-- [Demo](#demo)
-- [Feature](#feature-of-student-management-system)
-- [Technology](#technology)
-- [Screen Shot](#screen-shot)
+If you find a bug or have suggestions for improvements, feel free to open an issue or submit a pull request.
+
+## Table of Contents
+
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [Screenshots](#screenshots)
 - [Installation](#installation)
+- [Project Structure](#project-structure)
+- [Author](#author)
 
-Demo
------------------------------
-- **URL** - http://ems.tserm.com
-- **Username** -  github_user
-- **Password** - guser
+## Features
 
-Feature of Student Management System
------------------------------
-- Add Student Information
-- Admit Student In Multiple Program
-- Student Payment System
-- Student Attendence System
-- Generate Student Id Card
-- Program Add
-- Exam Add
-- Add Exam Result Add and generate Auto Ranking
-- Sending Result by SMS
-- Sending Notice By SMS
-- Institute Report (Payment,Expence,Income,Profit,Attendence)
-- All Activity are Auto Saved and Admin or User Can See Change Previous and Present Change
+### Student Management
+- Add and manage student information.
+- Maintain student profiles and records.
+- Admit students into multiple programs.
+- Manage student programs and batches.
 
-Technology
------------------------
+### Attendance Management
+- Record student attendance.
+- Manage attendance by program, batch, and date.
+- Generate monthly attendance reports.
+- View attendance information and records.
+
+### Payment Management
+- Manage student payments and payment records.
+- Track payment status.
+- Manage institutional income and expenses.
+- Generate payment and financial reports.
+
+### Examination and Result Management
+- Create and manage examinations.
+- Organize examination categories and subjects.
+- Add and manage examination results.
+- Generate student result information and rankings.
+- Provide public result viewing functionality.
+
+### ID Card Management
+- Generate student identification cards.
+- Customize ID card layouts.
+- Manage ID card information.
+- Print student ID cards.
+
+### Notice and Communication
+- Create and manage institutional notices.
+- Send notifications through the available SMS functionality.
+- Manage communication and notice records.
+- Includes an internal chat feature.
+
+### Dashboard and Reports
+- Interactive administrative dashboard.
+- Display student and notice information.
+- View attendance, payment, income, and expense reports.
+- Monitor institutional activities.
+- Maintain records of user activities and changes.
+
+## Technology Stack
+
+The project uses the following technologies and tools:
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development and server-side logic |
+| MySQL | Database management |
+| JavaScript | Frontend functionality and interactions |
+| AJAX | Asynchronous requests |
+| HTML5 | Web page structure |
+| CSS3 | Styling and layout |
+| Bootstrap | Responsive user interface |
+| jQuery | DOM manipulation and event handling |
+| DataTables | Interactive data tables |
+| Font Awesome | Icons and interface elements |
+| Google Charts | Dashboard visualizations |
+
+## Screenshots
+
+The following screenshots provide an overview of the application's interface and major modules.
+
+### Login and Dashboard
+
+![Login Screen](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/login_screen.png)
+
+![Dashboard](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/dashboard.PNG)
+
+### User and Student Management
+
+![User Profile](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/user_profile.PNG)
+
+![Student Profile](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/student_profile.PNG)
+
+### Student ID Card
+
+![Student ID Card](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/id_card.PNG)
+
+![Print ID Card](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/print_id_card.PNG)
+
+### Attendance Management
+
+![Monthly Attendance Report](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/monthly_attendence_report.PNG)
+
+### Payment Management
+
+![Payment Dashboard](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/payment_dashboard.PNG)
+
+![Payment Status List](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/payment_status_list.PNG)
+
+![Payment Receipt](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/payment_money_recept.PNG)
+
+### Communication and Activity Tracking
+
+![SMS Dashboard](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/sms_dashboard.PNG)
+
+![User Activity Comparison](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/compare_user_activity_data.PNG)
+
+### Customization and Settings
+
+![Multiple Themes](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/theme_change.PNG)
+
+![Institute Settings](https://raw.githubusercontent.com/Anuradha011/StudentManagementSystem/main/screen_shot/update_setting.png)
+
+## Installation
+
+Follow these steps to set up the project locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
 - PHP
-- Ajax
-- Java Script
-- Bootstrap
-- Html
-- css
-- mysql
+- MySQL
+- Apache Server
+- XAMPP, WAMP, or another local PHP development environment
+- Web browser
 
-Screen Shot
------------------------
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/login_screen.png) Login Screen | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/dashboard.PNG) Dashboard |
-|-|-|
+### Step 1: Clone the Repository
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/user_profile.PNG) User Profile | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/student_profile.PNG) Student Profile |
-|-|-|
+```bash
+git clone https://github.com/Anuradha011/StudentManagementSystem.git
+```
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/id_card.PNG) ID Card | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/print_id_card.PNG) Print ID Card | 
-|-|-|
+### Step 2: Move the Project
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/monthly_attendence_report.PNG) Student Attendence Report | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/payment_dashboard.PNG) Payment Dashboard |
-|-|-|
+If you are using XAMPP, move the cloned project folder into:
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/payment_status_list.PNG) Payment Status List | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/payment_money_recept.PNG) Payment Money Recept |
-|-|-|
+```text
+C:\xampp\htdocs\
+```
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/sms_dashboard.PNG) SMS Dashboard | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/compare_user_activity_data.PNG) Compare User Activity |
-|-|-|
+### Step 3: Start the Local Server
 
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/theme_change.PNG) Multiple Themes | ![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/update_setting.png) Update Institute Information |
-|-|-|
+Open XAMPP Control Panel and start:
 
-Installation
------------------------
-- Clone this project from https://github.com/amirhamza05/Student-Management-System
-- After clone you can see this installation screen
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/install_screen.png)
+- Apache
+- MySQL
 
-- Fill this database setup form and when you install button click then if information is correct then you see install success screen
-![screenshot](https://raw.githubusercontent.com/amirhamza05/Student-Management-System/master/screen_shot/install_success.png)
+### Step 4: Configure the Database
 
-- After this your install is complete then you can login this system. Your Default id and password is 'admin' and 'admin'.
+Create a MySQL database and configure the database connection according to the project's configuration files.
 
+The repository includes SQL files under the `sql/` directory:
 
+```text
+sql/
+├── install_sql.sql
+└── sql.sql
+```
 
+Use the database setup process provided by the application and ensure that your database connection details are configured correctly.
 
+### Step 5: Open the Application
+
+Open your browser and navigate to:
+
+```text
+http://localhost/StudentManagementSystem/
+```
+
+Follow the installation process displayed by the application, if required.
+
+Once the setup is complete, access the login page and sign in using the credentials configured during installation.
+
+## Project Structure
+
+```text
+StudentManagementSystem/
+│
+├── config/              # Database and application configuration
+├── layout/              # Common layouts and interface components
+├── page/                # Application modules and page interfaces
+│   ├── account/
+│   ├── attend/
+│   ├── exam/
+│   ├── id_card/
+│   ├── index/
+│   ├── notice/
+│   ├── payment/
+│   ├── program/
+│   ├── report/
+│   └── result/
+│
+├── script/              # Backend application logic
+├── sql/                 # Database SQL files
+├── screen_shot/         # Application screenshots
+├── student/             # Supporting application resources
+├── style/               # CSS, JavaScript, and UI resources
+├── tool/                # Supporting libraries and utilities
+│
+├── index.php            # Application entry point
+├── login.php            # Login page
+├── install_system.php   # Installation entry point
+└── README.md
+```
+
+## Author
+
+**Anuradha Pradhan**
+
+GitHub: [@Anuradha011](https://github.com/Anuradha011)
+
+Project Repository: [Student Management System](https://github.com/Anuradha011/StudentManagementSystem)
+
+---
+
+If you have suggestions, improvements, or encounter any issues, feel free to contribute through GitHub Issues or Pull Requests.
